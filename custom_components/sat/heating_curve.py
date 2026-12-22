@@ -82,7 +82,7 @@ class HeatingCurve:
     @staticmethod
     def calculate(target_temperature: float, outside_temperature: float) -> float:
         """Return the unscaled curve value for the given target and outdoor temperatures."""
-        return 4 * (target_temperature - 20) + 0.067 * (outside_temperature - 20) ** 2 + 0.2 * (outside_temperature - 20)
+         return 4 * (target_temperature - 20) + 0.067 * (outside_temperature - 20) ** 2 + 0.2 * (outside_temperature - 20)
 
     def reset(self):
         """Clear the cached curve value."""
